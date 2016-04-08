@@ -1,4 +1,4 @@
-#### See the [ben-jose Home Page](http://joseluisquiroga.github.io/ben-jose/).
+#### See the [ben-jose](http://joseluisquiroga.github.io/ben-jose/) Home Page.
 
 
 
